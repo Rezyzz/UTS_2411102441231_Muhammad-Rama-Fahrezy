@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS FORM DATA</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="kolom-kiri">
+            <div class="kartu">
+                <h2>Input Data</h2>
+                <form id="form-mahasiswa">
+                    <div class="form-grup">
+                        <label for="nama">NAMA LENGKAP</label>
+                        <input type="text" id="nama" name="nama" required>
+                    </div>
+                    <div class="form-grup">
+                        <label for="nim">NIM</label>
+                        <input type="text" id="nim" name="nim" required>
+                    </div>
+                    <div class="form-grup">
+                        <label for="semester">SEMESTER</label>
+                        <input type="number" id="semester" name="semester" min="1" max="14" required>
+                    </div>
+                    <div class="form-grup">
+                        <label for="prodi">PROGRAM STUDI</label>
+                        <input type="text" id="prodi" name="prodi" required>
+                    </div>
+                    <div class="form-grup">
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <button type="submit" class="tombol">Kirim Data</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="kolom-kanan">
+            
+            <div class="kartu info">
+                <h2>Informasi Pengiriman</h2>
+                <p>Apa yang terjadi saat Anda klik "Kirim Data"?</p>
+                <ul class="list-centang">
+                    <li>Data ditampilkan di Console.</li>
+                    <li>Data disimpan di array.</li>
+                    <li>Jumlah data di Update.</li>
+                    <li>Form akan kosong kembali.</li>
+                </ul>
+            </div>
+
+            <div class="kartu">
+                <h2>Tabel Mahasiswa</h2>
+                <table class="tabel-data">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama</th>
+                            <th>Info</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabel-body">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div> 
+
+</body>
+</html>
